@@ -25,10 +25,6 @@ The design combines a functional smartphone stand with a compact storage compart
 | Category | Product Design |
 | Application | Desk Accessory |
 
-## Design Preview
-
-![Mobile Phone Holder with Storage Drawer](mobile-holder-preview.webp)
-
 ## Design Purpose
 
 The purpose of this project is to explore practical product design through 3D CAD modeling while combining functionality and a compact form factor.
